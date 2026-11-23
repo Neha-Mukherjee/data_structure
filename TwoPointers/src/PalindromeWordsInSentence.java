@@ -32,6 +32,8 @@ public class PalindromeWordsInSentence {
 
     public static void main(String[] args) {
         String str = "racecar mom dont hi hello why wow";
+        //print the hashcode value not related i just wanted to see
+        System.out.println(str.hashCode());
         printPalindrome(str);
 
     }
